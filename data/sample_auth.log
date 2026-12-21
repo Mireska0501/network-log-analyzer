@@ -1,0 +1,25 @@
+Jan 15 09:11:00 server sshd[1234]: Failed password for alice from 192.168.1.11 port 44741 ssh2
+Jan 15 09:20:00 server sshd[1234]: Failed password for alice from 192.168.1.12 port 45925 ssh2
+Jan 15 09:26:00 server sshd[1234]: Accepted password for alice from 10.0.0.8 port 41584 ssh2
+Jan 15 09:30:00 server sshd[1234]: Failed password for root from 203.0.113.45 port 51000 ssh2
+Jan 15 09:30:38 server sshd[1234]: Failed password for root from 203.0.113.45 port 51001 ssh2
+Jan 15 09:31:16 server sshd[1234]: Failed password for root from 203.0.113.45 port 51002 ssh2
+Jan 15 09:31:54 server sshd[1234]: Failed password for admin from 203.0.113.45 port 51003 ssh2
+Jan 15 09:32:32 server sshd[1234]: Failed password for admin from 203.0.113.45 port 51004 ssh2
+Jan 15 09:33:10 server sshd[1234]: Failed password for admin from 203.0.113.45 port 51005 ssh2
+Jan 15 09:33:48 server sshd[1234]: Failed password for test from 203.0.113.45 port 51006 ssh2
+Jan 15 09:34:26 server sshd[1234]: Failed password for admin from 203.0.113.45 port 51007 ssh2
+Jan 15 09:50:00 server sshd[1234]: Accepted password for ops from 10.0.0.8 port 43611 ssh2
+Jan 15 09:55:00 server sshd[1234]: Accepted password for alice from 192.168.1.10 port 49195 ssh2
+Jan 15 10:02:00 server sshd[1234]: Accepted password for alice from 192.168.1.11 port 41679 ssh2
+Jan 15 10:11:00 server sshd[1234]: Accepted password for alice from 192.168.1.11 port 45514 ssh2
+Jan 15 10:31:00 server sshd[1234]: Accepted password for bob from 192.168.1.12 port 40711 ssh2
+Jan 15 10:48:00 server sshd[1234]: Accepted password for alice from 192.168.1.10 port 41535 ssh2
+Jan 15 10:54:00 server sshd[1234]: Accepted password for ops from 192.168.1.12 port 40106 ssh2
+Jan 15 11:27:00 server sshd[1234]: Failed password for alice from 192.168.1.11 port 41139 ssh2
+Jan 15 11:43:00 server sshd[1234]: Accepted password for alice from 192.168.1.10 port 44506 ssh2
+Jan 15 11:53:00 server sshd[1234]: Accepted password for ops from 192.168.1.10 port 49674 ssh2
+Jan 15 12:06:00 server sshd[1234]: Accepted password for bob from 192.168.1.10 port 46201 ssh2
+Jan 15 12:14:00 server sshd[1234]: Accepted password for alice from 10.0.0.8 port 45574 ssh2
+this line is not a log line at all
+Jan 15 10:00:00 server sshd[1234]: something else happened
